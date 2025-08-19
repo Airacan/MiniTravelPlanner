@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Mini Travel Planner</string>
+    <string name="navigation_drawer_open" translatable="false">Open navigation drawer</string>
+    <string name="navigation_drawer_close" translatable="false">Close navigation drawer</string>
+    <string name="nav_header_title">Mini Travel Planner</string>
+    <string name="nav_header_subtitle" translatable="false">coltlach@gmail.com</string>
+    <string name="nav_header_desc" translatable="false">Navigation header</string>
+    <string name="action_settings" translatable="false">Settings</string>
+    <string name="tickets_from" translatable="false">Round-Trip Cost: </string>
+    <string name="menu_home">Home</string>
+    <string name="menu_favourites">Favourites</string>
+    <string name="menu_gallery" translatable="false">Gallery</string>
+    <string name="menu_slideshow" translatable="false">Slideshow</string>
+    <string name="destination_name" translatable="false">Destination Name</string>
+    <string name="canada_ontario" translatable="false">Canada, Ontario</string>
+    <string name="todo" translatable="false">TODO</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
+</resources>

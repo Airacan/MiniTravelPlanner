@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mini Travel Planner</string>
+    <string name="nav_header_title">Mini Planificateur de Voyages</string>
+    <string name="menu_home">Accueil</string>
+    <string name="menu_favourites">Favoris</string>
+</resources>
